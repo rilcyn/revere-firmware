@@ -1,0 +1,11 @@
+target/
+.vscode/
+*.bin
+*.bin_crc_block
+*.bin.no_crc
+*.elf
+*.hex
+*.map
+*.lst
+*.log
+.DS_Store
